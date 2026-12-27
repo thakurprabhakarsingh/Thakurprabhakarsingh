@@ -162,6 +162,14 @@ Smart Driver Guard project for road safety, built with my Smart India Hackathon 
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=thakurprabhakarsingh&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true&custom_title=Prabhakar's%20Contribution%20Graph" width="100%" alt="Contribution activity graph"/>
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thakurprabhakarsingh/Thakurprabhakarsingh/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thakurprabhakarsingh/Thakurprabhakarsingh/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/thakurprabhakarsingh/Thakurprabhakarsingh/output/github-contribution-grid-snake.svg"/>
+</picture>
+
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:0369A1,100:0F172A&height=3" width="100%" alt=""/>
